@@ -1,2 +1,2 @@
-# https-github.com-hacker-4-good-Machine-Learning-ADSAI
+# Default adsai
 Learning AI/ML
